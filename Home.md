@@ -4,4 +4,4 @@ Welcome to the utk_ie421_2019 wiki!
 IE421 Spring 2019 Students CV Project
 
 * [Dr. Li] (https://web.utk.edu/~xli27/)
-* 
+* XP Li. [https://ilabutk.github.io/CV/](https://ilabutk.github.io/CV/)
