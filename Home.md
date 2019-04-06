@@ -7,4 +7,4 @@ IE421 Spring 2019 Students CV Project
 * XP Li. [https://ilabutk.github.io/CV/](https://ilabutk.github.io/CV/)
 * David Fryt [https://dfryt.github.io/Resume/dfryt_resume.html](https://dfryt.github.io/Resume/dfryt_resume.html)
 * Michael Zheng [https://imichaelzheng.github.io/MichaelZhengResume/](https://imichaelzheng.github.io/MichaelZhengResume/)
-* Zari Malbacias [https://malbaciasza.github.io/ZariM_CV/html5up-story/index.html]
+* Zari Malbacias https://malbaciasza.github.io/ZariM_CV/html5up-story/index.html
