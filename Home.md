@@ -8,3 +8,4 @@ IE421 Spring 2019 Students CV Project
 * David Fryt [https://dfryt.github.io/Resume/dfryt_resume.html](https://dfryt.github.io/Resume/dfryt_resume.html)
 * Michael Zheng [https://imichaelzheng.github.io/MichaelZhengResume/](https://imichaelzheng.github.io/MichaelZhengResume/)
 * Zari Malbacias https://malbaciasza.github.io/ZariM_CV/html5up-story/index.html
+* Kayla Arnsdorff https://karnsdor.github.io/KaylaArnsdorff/
