@@ -13,3 +13,4 @@ IE421 Spring 2019 Students CV Project
 * Abbey Williams https://awill248.github.io/Abbey_Resume/
 * Lee Malesh 
 * Courtney Hood https://cpayne34.github.io/CourtneyHoodResume/
+* Meredith McClintic https://mmcclin2.github.io/resumehomework/
