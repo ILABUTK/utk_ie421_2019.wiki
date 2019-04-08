@@ -11,4 +11,4 @@ IE421 Spring 2019 Students CV Project
 * Kayla Arnsdorff https://karnsdor.github.io/KaylaArnsdorff/
 * Eddie Karst https://ekarst1.github.io/CV/
 * Abbey Williams https://awill248.github.io/Abbey_Resume/
-* Lee Malesh HW_HTML.html
+* Lee Malesh 
