@@ -10,3 +10,4 @@ IE421 Spring 2019 Students CV Project
 * Zari Malbacias https://malbaciasza.github.io/ZariM_CV/html5up-story/index.html
 * Kayla Arnsdorff https://karnsdor.github.io/KaylaArnsdorff/
 * Eddie Karst https://ekarst1.github.io/CV/
+* Abbey Williams https://awill248.github.io/Abbey_Resume/
