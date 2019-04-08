@@ -14,3 +14,4 @@ IE421 Spring 2019 Students CV Project
 * Lee Malesh 
 * Courtney Hood https://cpayne34.github.io/CourtneyHoodResume/
 * Meredith McClintic https://mmcclin2.github.io/resumehomework/
+* Van Nguyen https://vnguye23.github.io/VansResume/
