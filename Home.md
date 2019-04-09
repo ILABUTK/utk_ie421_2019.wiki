@@ -38,3 +38,4 @@ IE421 Spring 2019 Students CV Project
 * Cody Legg https://overlegg.github.io/
 * Isaiah Minter https://minter10.github.io/Minter_Resume/
 * Jun Deng https://junbuggy88.github.io/CV/
+* Somer Olmstead https://solmstead1.github.io/Resume.somerolmstead/SomerOlmstead/index.html
