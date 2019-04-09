@@ -40,3 +40,4 @@ IE421 Spring 2019 Students CV Project
 * Jun Deng https://junbuggy88.github.io/CV/
 * Somer Olmstead https://solmstead1.github.io/Resume.somerolmstead/SomerOlmstead/index.html
 * Adam Larkey https://alarkey.github.io/Adam-Larkey-CV/
+* Kizer Harris https://kizerharris.github.io/CV/
