@@ -25,3 +25,4 @@ IE421 Spring 2019 Students CV Project
 * Madelaine Bayless https://madelainebayless.github.io/resume_website/
 * Vitor Zangirolame  https://vzangiro.github.io/Resume/
 * Lorna Treffert https://lmtreffert.github.io/
+* Frenando Blevins https://fblevins.github.io/Blevins-CV/
