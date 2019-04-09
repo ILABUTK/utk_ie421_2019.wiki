@@ -35,3 +35,4 @@ IE421 Spring 2019 Students CV Project
 * Aran Arab https://aranarab.github.io/AArabPublic/
 * Daniel O'Leary https://olearydx.github.io/
 * David Hammett https://nyxomer.github.io/Index.html
+* Cody Legg https://overlegg.github.io/
