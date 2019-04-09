@@ -5,7 +5,7 @@ IE421 Spring 2019 Students CV Project
 
 * [Dr. Li] (https://web.utk.edu/~xli27/)
 * XP Li. [https://ilabutk.github.io/CV/](https://ilabutk.github.io/CV/)
-* David Fryt [https://dfryt.github.io/Resume/]
+* David Fryt [https://dfryt.github.io/Resume/](https://dfryt.github.io/Resume/)
 * Michael Zheng [https://imichaelzheng.github.io/MichaelZhengResume/](https://imichaelzheng.github.io/MichaelZhengResume/)
 * Zari Malbacias https://malbaciasza.github.io/ZariM_CV/html5up-story/index.html
 * Kayla Arnsdorff https://karnsdor.github.io/KaylaArnsdorff/
