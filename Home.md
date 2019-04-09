@@ -30,3 +30,4 @@ IE421 Spring 2019 Students CV Project
 * Carter Costner https://cartercostner.github.io/IE421_Github_Repository/
 * Ethan Scott https://escott26.github.io/escott26/
 * Brennan Petty https://bpetty4.github.io/
+* Jake Isaacs https://jakeisaacs.github.io/JakeIsaacsResume.html
