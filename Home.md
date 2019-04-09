@@ -31,3 +31,4 @@ IE421 Spring 2019 Students CV Project
 * Ethan Scott https://escott26.github.io/escott26/
 * Brennan Petty https://bpetty4.github.io/
 * Jake Isaacs https://jakeisaacs.github.io/JakeIsaacsResume.html
+* Wojih Akeel https://wakeel1.github.io/CV/index.html
