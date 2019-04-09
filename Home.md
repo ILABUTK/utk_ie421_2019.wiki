@@ -29,3 +29,4 @@ IE421 Spring 2019 Students CV Project
 * Alexander Trice McCullar https://amccull7.github.io/TriceMcCullar/
 * Carter Costner https://cartercostner.github.io/IE421_Github_Repository/
 * Ethan Scott https://escott26.github.io/escott26/
+* Brennan Petty https://bpetty4.github.io/
