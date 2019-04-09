@@ -17,3 +17,4 @@ IE421 Spring 2019 Students CV Project
 * Van Nguyen https://vnguye23.github.io/VansResume/
 * Hassan Alhumood https://halhumoo.github.io/halhumoo/
 * Jonathan Luck https://jluck3.github.io/JonathanLuckResume/
+* Andrew McLaurine https://amclaur2.github.io/AndrewMcLaurineResume/
