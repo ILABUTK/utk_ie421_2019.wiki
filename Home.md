@@ -39,3 +39,4 @@ IE421 Spring 2019 Students CV Project
 * Isaiah Minter https://minter10.github.io/Minter_Resume/
 * Jun Deng https://junbuggy88.github.io/CV/
 * Somer Olmstead https://solmstead1.github.io/Resume.somerolmstead/SomerOlmstead/index.html
+* Adam Larkey https://alarkey.github.io/Adam-Larkey-CV/
