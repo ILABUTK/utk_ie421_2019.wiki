@@ -20,3 +20,4 @@ IE421 Spring 2019 Students CV Project
 * Andrew McLaurine https://amclaur2.github.io/AndrewMcLaurineResume/
 * Eduardo Tomazeli https://etomazel.github.io/EduardoTomazeliResume.html
 * Nathanial Allen https://nallen34.github.io/NathanialAllenResume.html
+* Dalton Bickel https://dbickel98.github.io/BickelResume/
