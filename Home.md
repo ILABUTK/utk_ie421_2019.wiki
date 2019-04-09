@@ -33,3 +33,4 @@ IE421 Spring 2019 Students CV Project
 * Jake Isaacs https://jakeisaacs.github.io/JakeIsaacsResume.html
 * Wojih Akeel https://wakeel1.github.io/CV/index.html
 * Aran Arab https://aranarab.github.io/AArabPublic/
+* Daniel O'Leary https://olearydx.github.io/
