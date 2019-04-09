@@ -19,3 +19,4 @@ IE421 Spring 2019 Students CV Project
 * Jonathan Luck https://jluck3.github.io/JonathanLuckResume/
 * Andrew McLaurine https://amclaur2.github.io/AndrewMcLaurineResume/
 * Eduardo Tomazeli https://etomazel.github.io/EduardoTomazeliResume.html
+* Nathanial Allen https://nallen34.github.io/NathanialAllenResume.html
