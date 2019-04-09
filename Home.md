@@ -36,3 +36,4 @@ IE421 Spring 2019 Students CV Project
 * Daniel O'Leary https://olearydx.github.io/
 * David Hammett https://nyxomer.github.io/Index.html
 * Cody Legg https://overlegg.github.io/
+* Isaiah Minter https://minter10.github.io/Minter_Resume/
