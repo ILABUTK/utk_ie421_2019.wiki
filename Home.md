@@ -34,3 +34,4 @@ IE421 Spring 2019 Students CV Project
 * Wojih Akeel https://wakeel1.github.io/CV/index.html
 * Aran Arab https://aranarab.github.io/AArabPublic/
 * Daniel O'Leary https://olearydx.github.io/
+* David Hammett https://nyxomer.github.io/Index.html
