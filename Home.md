@@ -21,3 +21,4 @@ IE421 Spring 2019 Students CV Project
 * Eduardo Tomazeli https://etomazel.github.io/EduardoTomazeliResume.html
 * Nathanial Allen https://nallen34.github.io/NathanialAllenResume.html
 * Dalton Bickel https://dbickel98.github.io/BickelResume/
+* Philip Throckmorton https://tzv732.github.io/
